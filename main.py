@@ -511,7 +511,10 @@ async def predict_metaphor(request: PredictionRequestRealAgent):
 async def root():
     return {"message": "Welcome to the Song Analysis API"}
 
+# For Render deployment - ensure app is available at module level
+app_instance = app
+
 if __name__ == "__main__":
     # Get the port from Render automatically
     port = int(os.environ.get("PORT", 8000))  # 8000 is fallback for local testing
-    uvicorn.run("main:app", host="0.0.0.0", port=port, reload=True)
+    uvicorn.run("main:app", host="0.0.0.0", port=port, reload=False)

@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+numpy
+torch
+transformers
+accelerate
+sentencepiece
+safetensors
+einops
+protobuf
+firebase-admin
